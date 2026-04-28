@@ -1,0 +1,233 @@
+/*
+    AI Productivity Coach Styling
+    The goal of this CSS is to create a clean, modern, easy-to-use interface.
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7fb;
+    color: #172033;
+    line-height: 1.6;
+}
+
+.hero {
+    background: linear-gradient(135deg, #152238, #25476a, #3c7ea6);
+    color: white;
+    padding-bottom: 70px;
+}
+
+.navbar {
+    width: min(1100px, 92%);
+    margin: auto;
+    padding: 24px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+}
+
+.navbar h1 {
+    margin: 0;
+    font-size: 1.4rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    opacity: 0.9;
+}
+
+.nav-links a:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+.hero-content {
+    width: min(900px, 92%);
+    margin: 55px auto 0;
+    text-align: center;
+}
+
+.tagline {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: bold;
+    opacity: 0.85;
+}
+
+.hero-content h2 {
+    font-size: clamp(2rem, 6vw, 4rem);
+    line-height: 1.1;
+    margin: 12px 0;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    max-width: 780px;
+    margin: 0 auto 28px;
+}
+
+.button,
+button {
+    display: inline-block;
+    background: #ffcf5a;
+    color: #172033;
+    border: none;
+    border-radius: 12px;
+    padding: 13px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.button:hover,
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+main {
+    width: min(1100px, 92%);
+    margin: -35px auto 50px;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 12px 30px rgba(39, 57, 84, 0.12);
+}
+
+.app-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.form-card label {
+    display: block;
+    font-weight: bold;
+    margin: 18px 0 7px;
+}
+
+textarea,
+select,
+input {
+    width: 100%;
+    padding: 13px;
+    border-radius: 12px;
+    border: 1px solid #cfd8e3;
+    font-size: 1rem;
+    background: #fbfdff;
+}
+
+textarea {
+    min-height: 135px;
+    resize: vertical;
+}
+
+button {
+    margin: 18px 8px 0 0;
+}
+
+button.secondary {
+    background: #e8edf5;
+}
+
+.output-card {
+    min-height: 420px;
+}
+
+.empty-state {
+    color: #697386;
+    font-style: italic;
+}
+
+.plan-box {
+    background: #f6f9ff;
+    border-left: 5px solid #3c7ea6;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: 15px;
+}
+
+.plan-box h3 {
+    margin-top: 0;
+}
+
+.schedule-item {
+    padding: 12px;
+    background: white;
+    border-radius: 12px;
+    margin: 10px 0;
+    border: 1px solid #dbe3ef;
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: #dcefff;
+    color: #245172;
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin: 4px 4px 4px 0;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.team-grid article {
+    background: #f6f9ff;
+    border-radius: 16px;
+    padding: 18px;
+    border: 1px solid #e1e8f2;
+}
+
+.concept-list li {
+    margin-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #68758a;
+}
+
+@media (max-width: 850px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .app-grid,
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        margin-top: -20px;
+    }
+}

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        AI Productivity Coach
+        Final Project Deliverable 7.1
+
+        This website was developed with help from multiple "AI employees":
+        - Planner AI: creates a personalized daily schedule
+        - Motivation AI: gives encouragement based on mood
+        - Optimization AI: improves the plan using simulated genetic algorithm logic
+        - Learning AI: simulates reinforcement learning through user feedback
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Productivity Coach</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <nav class="navbar">
+            <h1>AI Productivity Coach</h1>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#app">Use App</a>
+                <a href="#ai-team">AI Team</a>
+                <a href="#instructions">Instructions</a>
+            </div>
+        </nav>
+
+        <section class="hero-content">
+            <p class="tagline">Final Project Deliverable 7.1</p>
+            <h2>Plan smarter, stay motivated, and improve your day with AI.</h2>
+            <p>
+                This app helps users turn goals, mood, and available time into a personalized productivity plan.
+                It uses Natural Language Processing, sentiment analysis, simulated genetic algorithms, and simulated
+                reinforcement learning.
+            </p>
+            <a class="button" href="#app">Start Planning</a>
+        </section>
+    </header>
+
+    <main>
+        <section id="about" class="card">
+            <h2>Purpose of the App</h2>
+            <p>
+                The AI Productivity Coach is designed to help people organize their day when they feel busy,
+                tired, stressed, or unsure where to start. Instead of only making a simple to-do list, the app
+                analyzes the user's goals and mood to create a realistic plan with breaks, motivation, and
+                improvement suggestions.
+            </p>
+        </section>
+
+        <section id="app" class="app-grid">
+            <div class="card form-card">
+                <h2>Create Your Plan</h2>
+                <p>Enter your goals, mood, and time available. Then let the AI employees build your schedule.</p>
+
+                <label for="goals">What do you need to complete today?</label>
+                <textarea id="goals" placeholder="Example: finish homework, clean my room, go to the gym, study for math"></textarea>
+
+                <label for="mood">How are you feeling?</label>
+                <select id="mood">
+                    <option value="focused">Focused</option>
+                    <option value="happy">Happy</option>
+                    <option value="tired">Tired</option>
+                    <option value="stressed">Stressed</option>
+                    <option value="overwhelmed">Overwhelmed</option>
+                </select>
+
+                <label for="time">How many hours do you have?</label>
+                <input id="time" type="number" min="1" max="16" value="4">
+
+                <button onclick="generatePlan()">Generate Plan</button>
+                <button class="secondary" onclick="improvePlan()">Improve Plan</button>
+                <button class="secondary" onclick="clearPlan()">Clear</button>
+            </div>
+
+            <div class="card output-card">
+                <h2>Your AI Plan</h2>
+                <div id="result">
+                    <p class="empty-state">Your plan will appear here after you click Generate Plan.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="ai-team" class="card">
+            <h2>Meet the AI Employees</h2>
+            <div class="team-grid">
+                <article>
+                    <h3>Planner AI</h3>
+                    <p>Uses Natural Language Processing to read user goals and split them into tasks.</p>
+                </article>
+                <article>
+                    <h3>Motivation AI</h3>
+                    <p>Uses sentiment analysis to detect the user's mood and create a helpful message.</p>
+                </article>
+                <article>
+                    <h3>Optimization AI</h3>
+                    <p>Uses a simulated genetic algorithm to compare different plans and select the best one.</p>
+                </article>
+                <article>
+                    <h3>Learning AI</h3>
+                    <p>Uses simulated reinforcement learning by improving the plan when the user gives feedback.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="instructions" class="card">
+            <h2>How to Use</h2>
+            <ol>
+                <li>Type your daily goals into the text box.</li>
+                <li>Select your current mood.</li>
+                <li>Enter how many hours you have available.</li>
+                <li>Click <strong>Generate Plan</strong> to create a schedule.</li>
+                <li>Click <strong>Improve Plan</strong> to simulate reinforcement learning.</li>
+            </ol>
+        </section>
+
+        <section class="card">
+            <h2>Course Concepts Included</h2>
+            <ul class="concept-list">
+                <li><strong>Artificial Intelligence:</strong> Multiple AI employee roles work together.</li>
+                <li><strong>Natural Language Processing:</strong> The app processes written goals from the user.</li>
+                <li><strong>Sentiment Analysis:</strong> The app responds differently based on mood and keywords.</li>
+                <li><strong>Genetic Algorithm:</strong> The app creates multiple plan styles and chooses the best plan.</li>
+                <li><strong>Reinforcement Learning:</strong> The app improves recommendations after feedback.</li>
+                <li><strong>UX Design:</strong> The interface is simple, clear, and easy to understand.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created for Final Project Deliverable 7.1 | AI Productivity Coach</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
